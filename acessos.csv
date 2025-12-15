@@ -1,0 +1,4 @@
+timestamp,usuario,acao,status
+2025-12-01 08:01,Ana Souza,Login,Success
+2025-12-01 08:05,Carlos Lima,Login,Success
+2025-12-01 08:15,João Silva,Login,Fail
